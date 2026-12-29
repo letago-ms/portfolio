@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alex Morgan, Software Developer</title>
+<meta name="claude:search" content="A one-page developer portfolio with placeholder details. It shows an introduction, projects, work experience, skills, education and contact links in a clean blue layout that works in light and dark mode.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff7f6;--ink:#2b0b0e;--soft:#76484d;--line:#f0cbc9;--blue:#c1121f;--on:#fff;--hero:#b80f1c;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1c0a0c;--ink:#ffeceb;--soft:#d9aaad;--line:#4d2126;--blue:#ff7b80;--on:#1c0a0c;--hero:#8f0c17}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1c0a0c;--ink:#ffeceb;--soft:#d9aaad;--line:#4d2126;--blue:#ff7b80;--on:#1c0a0c;--hero:#8f0c17}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--ink);font:1.075rem/1.6 "Source Sans 3",system-ui,sans-serif}
+main,nav,footer{max-width:60rem;margin:auto;padding:1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+h1{font-size:clamp(3.2rem,10vw,6rem);font-weight:800;letter-spacing:-.03em}
+h2{font-size:1.7rem;color:var(--blue)}
+h3{font-size:1.2rem}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:flex-end}
+header{display:flex;flex-wrap:wrap-reverse;align-items:center;justify-content:space-between;gap:2rem;position:relative;isolation:isolate;overflow:hidden;background:var(--hero);color:#fff;padding:clamp(1.5rem,5vw,3.5rem);border-radius:24px;margin-bottom:2.5rem}
+header::before{content:"";position:absolute;z-index:-2;inset:-8%;background:url("photo.jpg") center 36%/cover no-repeat;animation:move-photo 12s ease-in-out infinite alternate}
+header::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,rgba(24,5,7,.94) 0%,rgba(24,5,7,.82) 42%,rgba(24,5,7,.18) 72%,rgba(24,5,7,.08) 100%)}
+@keyframes move-photo{from{transform:scale(1.08) translate3d(-1.5%,0,0)}to{transform:scale(1.16) translate3d(1.5%,-1%,0)}}
+@media(prefers-reduced-motion:reduce){header::before{animation:none}}
+header>div{flex:1 1 18rem;position:relative;z-index:1}
+header a{color:#fff}
+header a:focus-visible{outline-color:#fff}
+header p{font-size:1.35rem;max-width:36rem;margin:1.25rem 0 1.75rem}
+header .btn{display:inline-block;background:#fff;color:#a30f1b;padding:.7rem 1.3rem;border-radius:6px;font-weight:600;text-decoration:none;margin-right:1rem}
+section{display:grid;grid-template-columns:13rem 1fr;gap:1.5rem;padding:2.5rem 0;border-top:2px solid var(--line)}
+.item{margin-bottom:1.25rem;border-left:5px solid var(--blue);padding:.25rem 0 .25rem 1rem}
+.item:last-child{margin-bottom:0}
+.when{color:var(--soft)}
+footer{color:var(--soft);overflow-wrap:anywhere}
+@media(max-width:640px){section{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<main>
+<header>
+<div>
+<h1>Alex<br>Morgan</h1>
+<p>I’m a software developer who builds fast, clear web applications that people find easy to use.</p>
+<a class="btn" href="#contact">Get in touch</a><a href="#projects">See my work</a>
+</div>
+</header>
+
+<section id="projects"><h2>Projects</h2><div>
+<div class="item"><h3>TaskFlow</h3><p>A team task board with live updates, built with React, Node.js and PostgreSQL.</p><a href="https://github.com/alexmorgan-dev/taskflow">View code</a></div>
+<div class="item"><h3>BudgetBuddy</h3><p>A mobile-friendly expense tracker with monthly spending charts.</p><a href="https://github.com/alexmorgan-dev/budgetbuddy">View code</a></div>
+<div class="item"><h3>SkyCast</h3><p>A weather dashboard that stays useful on slow connections.</p><a href="https://github.com/alexmorgan-dev/skycast">View code</a></div>
+</div></section>
+
+<section id="experience"><h2>Experience</h2><div>
+<div class="item"><h3>Software Developer, BrightLabs</h3><p class="when">January 2024 to present</p><p>Build customer-facing features and cut average page load time by 35%.</p></div>
+<div class="item"><h3>Junior Developer, Northwind Digital</h3><p class="when">February 2022 to December 2023</p><p>Maintained client websites, built REST APIs and added automated tests.</p></div>
+<div class="item"><h3>IT Intern, Acme Solutions</h3><p class="when">2021</p><p>Supported staff and automated weekly reports with Python.</p></div>
+</div></section>
+
+<section id="skills"><h2>Skills</h2><div>
+<p><strong>Languages:</strong> JavaScript, TypeScript, Python, SQL, HTML, CSS</p>
+<p><strong>Frameworks:</strong> React, Node.js, Express, Django</p>
+<p><strong>Tools:</strong> Git, Docker, PostgreSQL, Figma</p>
+</div></section>
+
+<section><h2>Education</h2><div>
+<h3>BSc Computer Science</h3><p class="when">Example University, 2018 to 2021</p>
+</div></section>
+
+<section id="contact"><h2>Contact</h2><div>
+<p>Email: <a href="mailto:letagosekokotla01@gmail.com">letagosekokotla01@gmail.com</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/letago-sekokotla-91704034b/">linkedin.com/in/letago-sekokotla-91704034b/</a></p>
+<p>GitHub: <a href="https://github.com/letago-ms">https://github.com/letago-ms</a></p>
+<p>Location: Johannesburg, South Africa</p>
+</div></section>
+</main>
+<footer>© 2027 Letago Sekokotla</footer>
+</body>
+</html>
