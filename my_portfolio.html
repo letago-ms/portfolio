@@ -31,6 +31,8 @@ header::after{content:"";position:absolute;z-index:-1;inset:0;background:linear-
 @keyframes move-photo{from{transform:scale(1.08) translate3d(-1.5%,0,0)}to{transform:scale(1.16) translate3d(1.5%,-1%,0)}}
 @media(prefers-reduced-motion:reduce){header::before{animation:none}}
 header>div{flex:1 1 18rem;position:relative;z-index:1}
+header .hero-copy{flex:1 1 54%}
+header .photo-space{flex:1 1 28%;min-height:clamp(14rem,30vw,22rem)}
 header h1{max-width:10ch;text-shadow:0 2px 24px rgba(0,0,0,.18)}
 header a{color:#fff}
 header a:focus-visible{outline-color:#fff}
@@ -49,18 +51,19 @@ section>h2{position:sticky;top:5rem;align-self:start;padding-top:.35rem}
 .when{color:var(--soft)}
 footer{color:var(--soft);overflow-wrap:anywhere;text-align:center;padding-block:2rem}
 @media(prefers-reduced-motion:reduce){nav a,header a,.item{transition:none}}
-@media(max-width:640px){main,nav,footer{padding-inline:1rem}nav{justify-content:center}header{border-radius:18px;padding:2rem 1.5rem}header a{min-height:2.8rem}section{grid-template-columns:1fr;gap:1rem;padding:2.25rem 0}section>h2{position:static}}
+@media(max-width:640px){main,nav,footer{padding-inline:1rem}nav{justify-content:center}header{flex-wrap:wrap;border-radius:18px;padding:2rem 1.5rem}header .hero-copy,header .photo-space{flex-basis:100%}header .photo-space{min-height:9rem;margin-top:-1rem}header::after{background:linear-gradient(180deg,rgba(24,5,7,.92) 0%,rgba(24,5,7,.78) 58%,rgba(24,5,7,.2) 100%)}header::before{background-position:center center}header a{min-height:2.8rem}section{grid-template-columns:1fr;gap:1rem;padding:2.25rem 0}section>h2{position:static}}
 </style>
 </head>
 <body>
 <nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
 <main>
 <header>
-<div>
+<div class="hero-copy">
 <h1>Letago<br>Sekokotla</h1>
 <p>I’m a software developer who builds fast, clear web applications that people find easy to use.</p>
 <a class="btn" href="#contact">Get in touch</a><a href="#projects">See my work</a>
 </div>
+<div class="photo-space" aria-hidden="true"></div>
 </header>
 
 <section id="projects"><h2>Projects</h2><div>
